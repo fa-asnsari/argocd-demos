@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: chai-app
-        image: devopsadmin/chai-app:latest
+        image: devopsadmin786/chai-app:latest
         ports:
         - containerPort: 80
         env:
